@@ -1,0 +1,1 @@
+On Friday at 5pm I ran rm -rf in what I thought was the test folder, and the backup that would have saved us was the first thing it deleted.
